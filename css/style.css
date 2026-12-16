@@ -1,0 +1,178 @@
+/******************
+
+Color declaration on root in case of any changes 
+a change in the color will update every variable linked to it on the CSS
+
+*******************/
+
+:root {
+  --black: #1a1a1a;
+  --charcoal: #222222;
+  --orange: #ff6a13;
+  --warm-white: #f7f3ec;
+}
+
+/***************************************/
+
+body {
+  background-color: var(--charcoal);
+  color: var(--warm-white);
+}
+
+
+/*****************
+
+Navigation bar 
+ 
+***************/
+
+
+.navbar {
+  background-color: var(--black);
+}
+
+.navbar-dark .navbar-brand {
+  color: #ffffff;
+  letter-spacing: 0.05em;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: var(--orange);
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #ffffff;
+}
+
+.hero {
+  padding: 6rem 0;
+}
+
+.hero h1 {
+  color: var(--orange);
+  font-size: 3.5rem;
+}
+
+.hero p {
+  max-width: 32rem;
+}
+
+/***************************
+
+Main area Home Page and footer
+
+****************************/
+
+.btn-main {
+  background-color: #ffffff;
+  color: var(--charcoal);
+  border-color: #ffffff;
+}
+
+.btn-main:hover {
+  background-color: var(--orange);
+  border-color: var(--orange);
+  color: var(--black);
+}
+
+.btn-line {
+  background-color: transparent;
+  color: var(--orange);
+  border-color: var(--orange);
+}
+
+.btn-line:hover {
+  background-color: var(--orange);
+  color: var(--black);
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-alt {
+  background-color: #2a2a2a;
+}
+
+.section h2,
+.section h3 {
+  color: var(--orange);
+}
+
+.intro-text {
+  max-width: 40rem;
+}
+
+.facility-card {
+  background-color: transparent;
+  border: 1px solid var(--orange);
+  overflow: hidden;
+}
+
+.card-img-placeholder {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--black);
+  color: #aaaaaa;
+}
+
+.site-footer {
+  padding: 2.5rem 0;
+  background-color: var(--black);
+}
+
+/******************************
+
+CSS for the other pages, smaller header than main page
+
+****************************/
+
+.page-header {
+  padding: 4rem 0 2rem;
+}
+
+.page-header h1 {
+  color: var(--orange);
+}
+
+.page-header p {
+  max-width: 32rem;
+}
+
+/*******************************
+ 
+ Explore Page
+
+*******************************/
+.tour-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.tour-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+
+/********** Jump button *************/
+
+.tour-link {
+  background: none;
+  border: none;
+  padding: 0.25rem 0;
+  color: var(--orange);
+  text-align: left;
+}
+
+.tour-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}

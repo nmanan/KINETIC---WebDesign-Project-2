@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!--  As a name is funny Ctrl Alt Lift -->
+		<title> 
+			Explore The Gym | KINETIC
+		</title>  
+		<meta name="description" content="Virtual tour of the areas of KINETIC, weights, cardio, swimming pool and spa">
+
+		
+		<!-- CSS Bootstrap -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+		<!-- General CSS -->
+		<link rel ="stylesheet" href="../css/style.css"/>
+
+		<!-- JavaScript -->
+		<!-- defer attribute loads the script parallel to the website, optimisation -->
+		<script src="../javascript/explore.js" defer> </script>
+	</head>
+
+	<body>
+		<!-- Navigation Bar -->
+		<header>
+			<nav class="navbar navbar-expand-md navbar-dark">
+			  	<div class="container">
+			    	<a class="navbar-brand" href="../index.html">KINETIC</a>
+
+			    	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+			      		<span class="navbar-toggler-icon"></span>
+			    	</button>
+
+			    	<div class="collapse navbar-collapse" id="mainMenu">
+				      	<ul class="navbar-nav ms-auto">
+				        	<li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+				        	<li class="nav-item"><a class="nav-link active" aria-current="page" href="explore.html">Explore the gym</a></li>
+				        	<li class="nav-item"><a class="nav-link" href="workout.html">Build your workout</a></li>
+				        	<li class="nav-item"><a class="nav-link" href="contact.html">Join us</a></li>
+				      	</ul>	
+			  		</div>
+			  	</div>	
+			</nav>
+		</header>
+
+		<!-- Explore site to be done -->
+		<main>
+			<section class="page-header">
+				<div class="container">
+					<h1>Explore our facilities</h1>
+					<p>We do need some proper words here eventually</p>
+				</div>
+			</section>	
+
+			<section class="section section-alt">
+				<div class="container">
+					<div class="row g-4">
+
+						<div class="col-12 col-lg-8">
+							<img id="tourImage" class="tour-image" src="../images/Entrance.avif" alt="The gym entrance">
+							<div class="tour-controls">
+								<button type="button" id="prevButton" class="btn btn-line">Previous</button>
+								<span id="tourCounter">Stop 1 of 5</span>
+								<button type="button" id="nextButton" class="btn btn-main">Next</button>
+							</div>
+						</div>
+
+						<div class="col-12 col-lg-4">
+							<h2 id="tourTitle">Entrance</h2>
+							<p id="tourText">Description of this area goes here.</p>
+							<h3 class="h5">Jump to</h3>
+							<ul id="tourList" class="list-unstyled">
+							<!-- JavaScript will fill this in later -->
+							</ul>
+						</div>
+
+					</div>
+				</div>
+			</section>
+
+
+		</main>
+		<!-- Footer Area -->
+		<footer class="site-footer">
+			<div class="container">
+				<p class="mb-1">Opening hours: Mon - Fri  6:45am - 11:00pm , Sat -Sun 7:30am - 10:00pm </p>
+				<p class="mb-1">Address: Somewhere in your heart Phone: 083083083 Email: kineticDublin@k-gym.com</p>
+				<p class="mb-1">KINETIC cool as it is, is a fictional gym for educational purposes.</p>
+			</div>
+		</footer>
+
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+	</body>
+</html>
